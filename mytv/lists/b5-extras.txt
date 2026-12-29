@@ -1,0 +1,5 @@
+# Sony BRAVIA 4K VH22 batch 5: Sony extras not used. Disabled, not uninstalled.
+com.sony.dtv.livingfit
+com.sony.dtv.ecodashboard
+com.sony.dtv.osat.music
+com.sony.dtv.smartmediaapp

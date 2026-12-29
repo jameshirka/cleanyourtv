@@ -1,0 +1,8 @@
+# Sony BRAVIA 4K VH22 batch 1: telemetry and remote support. Disabled, not uninstalled.
+tv.samba.ssm
+tv.samba.ssm.ui
+com.sonyericsson.idd.agent
+com.sony.dtv.usercontext
+com.qterics.da.product
+com.sony.dtv.da.service
+com.google.android.feedback

@@ -1,0 +1,4 @@
+# batch 4: Google TV stock launcher and setup wizard, replaced by com.gathin.tvhome.
+# Re-enable both before a factory reset. Disabling setupwraith deleted the Wi-Fi network saved at first setup.
+com.google.android.tungsten.setupwraith
+com.google.android.apps.tv.launcherx

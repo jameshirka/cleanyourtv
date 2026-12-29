@@ -1,0 +1,18 @@
+{
+  "dock_apps": [
+    "com.netflix.ninja",
+    "com.amazon.amazonvideo.livingroom",
+    "com.google.android.youtube.tv",
+    "au.com.tenplay"
+  ],
+  "hidden_apps": [
+    "com.sony.dtv.tvx",
+    "com.sony.dtv.notificationcenter"
+  ],
+  "live_tv_package": "com.sony.dtv.tvx",
+  "app_keys": [
+    "scan:496:com.plexapp.android",
+    "scan:507:com.plexapp.android",
+    "scan:646:settings"
+  ]
+}

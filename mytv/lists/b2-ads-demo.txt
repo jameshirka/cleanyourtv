@@ -1,0 +1,7 @@
+# Sony BRAVIA 4K VH22 batch 2: Sony ads, recommendations, demo mode. Disabled, not uninstalled.
+com.sony.dtv.sonyselect
+com.sony.dtv.promos
+com.sony.dtv.sonytab
+com.sony.dtv.demosupport
+com.sony.dtv.demosystemsupport
+com.sony.dtv.multiscreendemo

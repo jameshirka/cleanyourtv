@@ -1,0 +1,10 @@
+# Sony BRAVIA 4K VH22 batch 3: streaming apps the owner did not tick. Disabled, not uninstalled.
+com.google.android.youtube.tvkids
+com.google.android.youtube.tvmusic
+com.apple.atve.sony.appletv
+com.crunchyroll.crunchyroid
+au.com.streamotion.ares.tv
+au.com.optus.sport.androidtv
+com.cbs.ca
+com.sonypicturescore
+com.google.android.videos
